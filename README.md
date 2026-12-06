@@ -7,8 +7,9 @@
 </samp>
 </p>
 
-Frontend Engineer at dtcpay, where I work on a payments platform serving 20,000+ users. I also build LLM agents that audit each other.
+I ship React and Kotlin on a payments platform serving 20,000+ users — and build LLM agents that audit each other.
 
 - **[ai-stock-analysis](https://github.com/KelvinYou/ai-stock-analysis)** — four analyst agents argue through a debate stage, and every signal is graded walk-forward. That is how I know the factor still lagged buy-and-hold.
 - **[personal-os](https://github.com/KelvinYou/personal-os)** — Personal management system that turns daily logs into weekly reviews and schedules, with rules enforced in code.
 - **[portfolio-website](https://github.com/KelvinYou/portfolio-website)** — source of this site: Next.js, MDX blog, three languages.
+- **[recon-assistant](https://github.com/KelvinYou/recon-assistant)** — bank reconciliation where code decides every match and a model only explains it, with line citations. The 15 golden cases came first.
