@@ -7,7 +7,7 @@
 </samp>
 </p>
 
-I ship React and Kotlin on a payments platform serving 20,000+ users — and build LLM agents that audit each other.
+I ship React and Kotlin on a production payments platform, and build LLM agents that audit each other.
 
 - **[ai-stock-analysis](https://github.com/KelvinYou/ai-stock-analysis)** — four analyst agents argue through a debate stage, and every signal is graded walk-forward. That is how I know the factor still lagged buy-and-hold.
 - **[personal-os](https://github.com/KelvinYou/personal-os)** — Personal management system that turns daily logs into weekly reviews and schedules, with rules enforced in code.
